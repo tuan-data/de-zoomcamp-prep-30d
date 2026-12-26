@@ -1,0 +1,14 @@
+# Secrets & environment variables
+.env
+*.env
+
+# Raw data files (keep repo lightweight)
+data/
+*.csv
+*.parquet
+*.db
+
+# Python & IDE
+__pycache__/
+.venv/
+.DS_Store
